@@ -85,3 +85,4 @@ export async function GET() {
 | Date | Changes |
 |------|---------|
 | Initial | Template created with base setup |
+| 2026-03-02 | Built complete Gurukul Wizard ML Hack website in `gurukul/` directory — PHP 8 + MySQL/MariaDB for shared hosting. Includes 2-column layout, visual icon sidebar menu, enrollment form, GPay/PhonePe QR payment, attendance tracker, admin panel, and full ML curriculum (12 modules). |
